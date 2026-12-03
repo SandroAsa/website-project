@@ -1,22 +1,9 @@
 nav{
-    display: flex;
     position: fixed;
-    top: 20px;
-    left: 50%;
-    transform: translate(-50%);
     background-color: black;
     border-radius: 5px;
-    width: 80%;
-    height: 120px;
-    justify-content: space-between;
-    z-index: 1000;
-    a{
-        font-size: clamp(1rem, 1rem + 1vw, 2rem);
-        color: white;
-        text-decoration: none;
-        font-family: 'publicsans', sans-serif;
-    }
-    
+    width: 100%;
+    padding: 6px 0px;
 }
 .navbar-brand{
     width: fit-content;
@@ -36,6 +23,7 @@ nav{
 .drawer-body{
     display: flex;
     justify-content: space-between;
+    background-color: black;
     padding: 0px 24px;
     height: fit-content;
 }
@@ -53,4 +41,10 @@ nav{
 }
 .navright{
     padding: 0 5vw 0 0;
+}
+@media screen and (max-width: 660px) {
+    .navbar-nav{
+        gap: 12px;
+        font-size: clamp(0.5rem, 0.5rem + 0.8vw, 1rem);
+    }
 }

@@ -53,7 +53,47 @@
             </div>
         </div>
         <div class="sectone-form">
+            <form>
+                <div class="sectone-form-name">
+                    <div class="sectone-form-firstname">
+                        <label for="firstname">First name *</label><br>
+                        <input type="text" id="firstname" required>
+                    </div>
+                    <div class="sectone-form-lastname">
+                        <label for="lastname">Last name *</label><br>
+                        <input type="text" id="lastname" required>
+                    </div>
+                </div>
+                <div class="sectone-form-email">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="sectone-form-phone">
+                    <div class="sectone-form-phone-label">
+                        <label for="phone">Phone</label>                    
+                    </div>
+                    <div class="sectone-form-phone-info">
+                        <select name="select">
+                            <option value="select" selected disabled>🌍 Select</option>
+                            <option value="ge">Georgia +995</option>
+                            <option value="sp">Spain +34</option>
+                            <option value="br">Brazil +55</option>
+                        </select>
+                        <input type="tel" id="phone">                    
+                    </div>
 
+                </div>
+                <div class="sectone-form-textarea">
+                    <div class="sectone-form-textarea-label">
+                        <label for="txtarea">Leave us a message</label>                    
+                    </div>
+
+                    <textarea name="message" id="txtarea"></textarea>
+                </div>
+                <div class="sectone-form-button">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
         </div>
         <div class="sectone-first-footer">
             <div class="f-footer-address">

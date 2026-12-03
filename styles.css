@@ -36,6 +36,8 @@ a{
     color: white;
     font-family: 'alter', sans-serif;
     width: 50%;
+    text-align: center;
+        
 }
 .sectone-button{
     display: flex;
@@ -275,6 +277,7 @@ a{
     padding: 48px 0px;
     gap: 32px;
     align-items: center;
+    text-align: center;
 }
 .sectfive-info-header{
     padding-top: 48px;
@@ -499,9 +502,14 @@ a{
         align-items: center;
         padding-left: 0px;
     }
+    .sect-four{
+        height: fit-content;
+        padding: 3vh 0px;
+    }
     .sectfour-card{
         gap: 24px;
         height: fit-content;
+        width: 70%;
     }
     .sectfour-card-text{
         height: calc(fit-content + 10vh)
